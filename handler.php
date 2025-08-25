@@ -1,7 +1,10 @@
+<h1>Form Processing</h1>
 <?php
-// URL: example.php?name=John&age=30
-//http://localhost/conditions/exmple_handler.php?name=David+Palma
+// Check if the 'name' parameter is present in the URL using $_GET
+if (isset($_GET['name'])) {
+// Retrieve the value of the 'name' parameter using $_GET
 $name = $_GET['name'];
-$age = $_GET['age'];
-echo "Hello, $name! You are $age years old.";
+// Display the submitted name
+echo "<p>Hello, $name! You submitted this data using GET method.</p>";
+}
 ?>
