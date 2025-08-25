@@ -7,7 +7,7 @@
 </head>
 <body>
   <h1>Form Example</h1>
-  <form action="handler.php" method="post">
+  <form action="handler.php" method="get">
     <label for="name">Enter your name:</label>
     <input type="text" name="name" id="name">
     <input type="submit" value="Submit">
